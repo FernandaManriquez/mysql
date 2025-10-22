@@ -1,2 +1,3 @@
 # mysql
-hm
+User:  US21695096
+PASSWD:  Bdy1102.2169
